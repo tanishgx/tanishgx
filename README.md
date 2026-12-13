@@ -72,7 +72,7 @@ class Tanish:
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=tanishgx&bg_color=1a1a1a&color=ffffff&line=c8f064&point=ffffff&area=true&area_color=c8f064&hide_border=true" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tanishgx&theme=github_dark" />
 </p>
 
 ---
