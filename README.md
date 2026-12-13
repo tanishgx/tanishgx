@@ -63,7 +63,7 @@ class Tanish:
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=tanishgx&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=1a1a1a&title_color=c8f064&icon_color=c8f064&text_color=ffffff&ring_color=c8f064" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=tanishgx&show_icons=true&count_private=true&hide_border=true&bg_color=1a1a1a&title_color=c8f064&icon_color=c8f064&text_color=ffffff&ring_color=c8f064" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanishgx&layout=compact&langs_count=8&hide_border=true&bg_color=1a1a1a&title_color=c8f064&text_color=ffffff" />
 </p>
 
